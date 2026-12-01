@@ -3,12 +3,13 @@
 ## Practical exercise
 
 **Part 1**
-Take five minutes to think about two different kind of situations:
+
+Take five minutes to think about two different kinds of situations:
 
 1. One that made you really feel at ease
 2. One that made you feel really uncomfortable 
 
-These have to be situations in which you were with other people.
+These must situations in which you were with other people.
 
 Think about what made you feel the way you felt:
 

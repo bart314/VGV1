@@ -35,8 +35,8 @@ Salvator Dalí | Lobster Telephone (1936) | [Wikipedia](https://en.wikipedia.org
 Domestik | Lost (2016) | [Youtube](https://www.youtube.com/watch?v=tx3LkIEasaY)
 Huma Bhabha | Bleekmen (2010) | [MoMa](https://www.moma.org/collection/works/143370)
 Irma Hünerfauth | Statt Luft – Stadtluft (1971) | [irma-huenerfauth.de](https://www.irma-huenerfauth.de/en/occammensch.html)
-Svetlana Kopystiansky | Achitecton (1979) | [Centre Pompidou](https://www.centrepompidou.fr/fr/ressources/oeuvre/cXrxRp)
 
+![A metaphorical object in the central hallway of the Academy](../imgs/steel-metaphor.jpeg)
 
 ## Lectures
 

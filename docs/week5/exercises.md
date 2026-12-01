@@ -3,7 +3,7 @@
 
 ## Practical exercise
 
-For the practical exercise of this week, we ask you to bring a commercial poster to class – a poster that communicates its convincing message very clear and immediate. The poster should contain both text and images. It is necessary that you bring this poster phyisically (so either a real poster, or a print of one).
+For the practical exercise of this week, we ask you to bring a commercial poster to class – a poster that communicates its convincing message very clear and immediate. The poster should contain both text and images. It is necessary that you bring this poster physically (so either a real poster, or a print of one).
 
 ![A commercial poster](../imgs/commercial-poster.jpeg)
 

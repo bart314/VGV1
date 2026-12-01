@@ -13,7 +13,7 @@
 In this exercise, we are going to *experience* different *Umwelts*.
 
 1. Choose a __perspective__: a non-human animal, a human with some impairments, a technical system.
-2. Define the __Umwelt__: what does *exist* in this Umwel? What is perceivable and what remains hidden, what triggers reactions or interactions?
+2. Define the __Umwelt__: what *exists* in this Umwetl? What is perceivable and what remains hidden, what triggers reactions or interactions?
 3. Create a __representation__: create an artwork that enacts this Umwelt, e.g. a small video, a short performance, a strange interaction.
 4. Plenary __presentation__: we will show some of the results, on basis of which the group needs to come up with what (kind of) Umwelt is being represented.
 

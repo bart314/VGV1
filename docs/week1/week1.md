@@ -30,11 +30,12 @@ We will talk about the way buildings form space in the same way that rituals for
 
 Who | What | Where
 --|--|--
+Max Siedentopf | Toto Forever | [maxsiedentopf.com](https://maxsiedentopf.com/toto-forever/)
 Cory Arcange | Super Mario Clouds (2002) | [Youtube](https://www.youtube.com/watch?v=fCmAD0TwGcQ)
+Patrick Jean | Pixels (2010) | [Youtube](https://www.youtube.com/watch?v=ugV6cLgwomo)
 Erwin Wurm | One Minute Sculptures (2025) | [Youtube](https://www.youtube.com/watch?v=vX91fcNjhlc)
 Zbigniew Rybczyński | Tango (1980) | [Youtube](https://www.youtube.com/watch?v=AcHGjrt8-gM)
 Cyriak | Circles (2010) | [Youtube](https://www.youtube.com/watch?v=-0Xa4bHcJu8)
-Patrick Jean | Pixels (2010) | [Youtube](https://www.youtube.com/watch?v=ugV6cLgwomo)
 
 ## Lectures
 
