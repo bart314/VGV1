@@ -5,6 +5,8 @@
 
 For the practical exercise of this week, we ask you to bring a commercial poster to class – a poster that communicates its convincing message very clear and immediate. The poster should contain both text and images. It is necessary that you bring this poster physically (so either a real poster, or a print of one).
 
+Be aware that you will be asked to actually work with this poster, so don't bring you original copy of the Coca Cola commercial from 1955.
+
 ![A commercial poster](../imgs/commercial-poster.jpeg)
 
 Deconstruct or undermine the message of your poster using two deconstructive strategies from the list below. Apply these strategies in such a way that your deconstructed ad parodies or ironizes the original message and reveals a hidden meaning—making present what was previously absent. Clearly describe which two strategies you used.
@@ -43,3 +45,5 @@ Read the text [*How to write about Africa*](../files/How-to-Write-About-Africa.p
 As always, the processed text will be part of your exercises book. 
 
 __Part 2: Writing__
+
+Make a small description of your deconstructed poster: what did you do (change, add, remove) from the original to change its meaning?
