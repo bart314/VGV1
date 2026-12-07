@@ -13,7 +13,7 @@ Deconstruct or undermine the message of your poster using two deconstructive str
 
 For inspiration, see: 
 
-- [Robert Colescott: Subverting History with Satire and Color](https://www.theartdistricts.org/news/robert-colescott-subverting-history-with-satire-and-color)
+- [Robert Colescott: Subverting History with Satire and Color](https://theartdistricts.substack.com/p/robert-colescott-subverting-history)
 
 - [Classic Paintings Provide the Perfect Backdrop for Feminist Memes About Mansplaining](https://hyperallergic.com/582404/nicole-tersigni-men-to-avoid-in-art-and-life/)
 
