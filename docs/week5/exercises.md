@@ -34,7 +34,7 @@ __Reverse or queer the Binary Opposition__
 - Or queer the binary opposition. Turn the word humanity into humanimality, or turn humanity into humus-ity (Humus is dark, organic material that forms in soil when matter (animal, leaves and so on)  decays, essential to the fertility of the earth)
 - Make the opposite dominant, are make present what is absent (what is left out).
 
-![George Washinton crossing the Delaware – or is he?](../imgs/george-washington-carver-crossing-the-delaware.jpeg)
+![Rober Colescott: George Washinton Carver crossing the Delaware (1975)](../imgs/george-washington-carver-crossing-the-delaware.jpeg)
 
 
 ## Textual excercise
