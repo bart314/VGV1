@@ -25,3 +25,11 @@ __Part 2: Writing__
 
 Finish the creation story that was part of [the practical exercise](#practical-exercise). You can do this in group, but please deliver it on an individual basis.
 
+In his [*Before they pass away*](https://www.jimmynelson.com/product/before-they-pass-away/), world-renowned photographer [Jimmy Nelson](https://www.jimmynelson.com/) used the following items to introduce every community he has visited and photographed. You can think among the same lines:
+
+- Origin
+- Traditions
+- Beliefs
+- Daily life
+- Diet
+
